@@ -13,7 +13,7 @@
   ],
   "browser_specific_settings": {
     "gecko": {
-      "id": "wikimasters-tools@kzfamily",
+      "id": "wikimasters-tools@kzfamily.dev",
       "strict_min_version": "140.0",
       "data_collection_permissions": {
         "required": [
